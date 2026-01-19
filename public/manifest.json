@@ -8,43 +8,54 @@
   "orientation": "portrait-primary",
   "background_color": "#ffffff",
   "theme_color": "#10b981",
-  "categories": ["utilities", "education", "lifestyle"],
+  "categories": ["sustainability", "education", "lifestyle"],
   "lang": "en-US",
   "dir": "ltr",
-  "screenshots": [
+  "icons": [
     {
       "src": "/icon.svg",
-      "sizes": "540x720",
+      "sizes": "any",
       "type": "image/svg+xml",
-      "form_factor": "narrow"
+      "purpose": "any maskable"
     }
   ],
-  "categories": ["sustainability", "education", "lifestyle"],
-  "screenshots": [],
   "shortcuts": [
     {
-      "name": "Chat Assistant",
+      "name": "Chat",
       "short_name": "Chat",
-      "description": "Ask the AI assistant",
+      "description": "Ask waste disposal questions",
       "url": "/chat",
-      "icons": [
-        {
-          "src": "/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
+      "icons": [{ "src": "/icon.svg", "sizes": "96x96" }]
     },
     {
-      "name": "Analytics",
-      "short_name": "Stats",
-      "description": "View your impact",
-      "url": "/analytics",
-      "icons": [
-        {
-          "src": "/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
+      "name": "Scan Waste",
+      "short_name": "Scan",
+      "description": "Identify waste with camera",
+      "url": "/chat",
+      "icons": [{ "src": "/icon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Impact",
+      "short_name": "Impact",
+      "description": "View your environmental impact",
+      "url": "/impact",
+      "icons": [{ "src": "/icon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Map",
+      "short_name": "Map",
+      "description": "Find recycling centers",
+      "url": "/map",
+      "icons": [{ "src": "/icon.svg", "sizes": "96x96" }]
     }
-  ]
+  ],
+  "share_target": {
+    "action": "/chat",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
 }
