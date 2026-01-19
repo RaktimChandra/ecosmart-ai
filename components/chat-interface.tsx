@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import toast, { Toaster } from 'react-hot-toast';
 import { cn } from '@/lib/utils';
 import { LanguageSwitcher } from './language-switcher';
+import { VoiceInput } from './voice-input';
 import { useLanguage } from '@/hooks/useLanguage';
 import { AnalyticsStore } from '@/lib/analytics-store';
 import { ChatHistoryStore } from '@/lib/chat-history';
@@ -13,6 +14,7 @@ import Link from 'next/link';
 import { ImageClassifier } from './image-classifier';
 import { BarcodeScanner } from './barcode-scanner';
 import { ChatMessage } from './chat-message';
+import { generateFollowUpQuestions, getPersonalizedRecommendations, type FollowUpQuestion } from '@/lib/follow-up-questions';
 
 interface Message {
   id: string;
@@ -44,6 +46,8 @@ export function ChatInterface() {
   const [isListening, setIsListening] = useState(false);
   const [showScanner, setShowScanner] = useState(false);
   const [showImageClassifier, setShowImageClassifier] = useState(false);
+  const [followUpQuestions, setFollowUpQuestions] = useState<FollowUpQuestion[]>([]);
+  const [queryHistory, setQueryHistory] = useState<string[]>([]);
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<any>(null);
@@ -164,6 +168,13 @@ export function ChatInterface() {
           return newMessages;
         });
         setIsTyping(false);
+        
+        // Generate follow-up questions
+        const newQueryHistory = [...queryHistory, messageText];
+        setQueryHistory(newQueryHistory);
+        const followUps = generateFollowUpQuestions(messageText, data.response || '');
+        const personalized = getPersonalizedRecommendations(newQueryHistory);
+        setFollowUpQuestions([...followUps, ...personalized].slice(0, 4));
         
         if (data.type === 'classification' && data.category) {
           AnalyticsStore.trackClassification(data.category);
@@ -330,6 +341,52 @@ export function ChatInterface() {
                   className="text-left px-4 py-3 text-sm bg-gradient-to-r from-gray-100 to-gray-50 dark:from-gray-800 dark:to-gray-900 hover:from-green-50 hover:to-green-100 dark:hover:from-green-900/20 dark:hover:to-green-800/20 rounded-xl transition-all border border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-500 shadow-sm hover:shadow-md group"
                 >
                   <span className="group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors">{question}</span>
+                </motion.button>
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Follow-up Questions */}
+      <AnimatePresence>
+        {followUpQuestions.length > 0 && (
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="px-4 pb-2 relative z-10"
+          >
+            <p className="text-xs text-gray-500 dark:text-gray-400 mb-2 font-medium flex items-center gap-1">
+              <Sparkles className="w-3 h-3 text-blue-500" />
+              You might also want to know:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              {followUpQuestions.map((fq, index) => (
+                <motion.button
+                  key={index}
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: index * 0.05 }}
+                  whileHover={{ scale: 1.02, x: 2 }}
+                  whileTap={{ scale: 0.98 }}
+                  onClick={() => {
+                    handleSend(fq.question);
+                    setFollowUpQuestions([]);
+                  }}
+                  className="text-left px-3 py-2 text-xs bg-gradient-to-r from-blue-50/80 to-purple-50/80 dark:from-blue-900/20 dark:to-purple-900/20 hover:from-blue-100 hover:to-purple-100 dark:hover:from-blue-900/30 dark:hover:to-purple-900/30 rounded-lg transition-all border border-blue-200/50 dark:border-blue-800/50 hover:border-blue-400 dark:hover:border-blue-600 shadow-sm hover:shadow group"
+                >
+                  <div className="flex items-start gap-2">
+                    <span className="text-sm">{fq.icon}</span>
+                    <div className="flex-1 min-w-0">
+                      <div className="text-[10px] uppercase tracking-wider text-blue-600 dark:text-blue-400 font-semibold mb-0.5 opacity-75">
+                        {fq.category}
+                      </div>
+                      <div className="text-gray-700 dark:text-gray-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors line-clamp-2">
+                        {fq.question}
+                      </div>
+                    </div>
+                  </div>
                 </motion.button>
               ))}
             </div>
