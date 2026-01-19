@@ -1,24 +1,22 @@
 {
   "name": "EcoSmart AI - Waste Segregation Assistant",
   "short_name": "EcoSmart AI",
-  "description": "AI-powered waste segregation and recycling assistant for sustainable living",
+  "description": "AI-powered waste segregation assistant with image recognition, voice input, and community features",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#22c55e",
   "orientation": "portrait-primary",
-  "icons": [
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "categories": ["utilities", "education", "lifestyle"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "screenshots": [
     {
-      "src": "/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "/icon.svg",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
     }
   ],
   "categories": ["sustainability", "education", "lifestyle"],
