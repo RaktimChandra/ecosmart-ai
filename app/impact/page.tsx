@@ -292,7 +292,7 @@ export default function ImpactDashboard() {
             initial={{ scale: 0.9 }}
             animate={{ scale: 1 }}
             className="bg-white dark:bg-gray-900 rounded-2xl p-6 max-w-2xl w-full max-h-[80vh] overflow-y-auto"
-            onClick={e => e.stopPropagation()}
+            onClick={(e: React.MouseEvent) => e.stopPropagation()}
           >
             <div className="flex justify-between items-center mb-4">
               <h3 className="text-2xl font-bold">Monthly Report</h3>
