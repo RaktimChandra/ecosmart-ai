@@ -1,0 +1,338 @@
+[
+  {
+    "item": "banana peel",
+    "category": "Biodegradable",
+    "disposal": "Place in organic/compost bin. Can be composted at home or disposed in green waste.",
+    "ecoTip": "Composting banana peels reduces methane emissions from landfills and creates nutrient-rich fertilizer for plants.",
+    "keywords": ["banana", "peel", "fruit peel", "organic"]
+  },
+  {
+    "item": "plastic water bottle",
+    "category": "Recyclable",
+    "disposal": "Remove cap, rinse thoroughly, and place in recycling bin. Caps can be recycled separately.",
+    "ecoTip": "Recycling one plastic bottle saves enough energy to power a laptop for 3 hours. Consider using reusable bottles.",
+    "keywords": ["plastic", "bottle", "water bottle", "pet bottle"]
+  },
+  {
+    "item": "battery",
+    "category": "Hazardous",
+    "disposal": "Take to designated e-waste or hazardous waste collection center. Never throw in regular trash.",
+    "ecoTip": "Batteries contain toxic heavy metals. One battery can contaminate 600,000 liters of water if improperly disposed.",
+    "keywords": ["battery", "batteries", "aa battery", "lithium battery"]
+  },
+  {
+    "item": "glass bottle",
+    "category": "Recyclable",
+    "disposal": "Rinse and place in glass recycling bin. Remove caps and labels if possible.",
+    "ecoTip": "Glass can be recycled endlessly without loss of quality. Recycling glass saves 30% of energy compared to making new glass.",
+    "keywords": ["glass", "bottle", "jar", "glass container"]
+  },
+  {
+    "item": "pizza box",
+    "category": "Depends",
+    "disposal": "If grease-stained: tear off clean parts for recycling, compost or trash the greasy parts. Clean boxes can be fully recycled.",
+    "ecoTip": "Greasy cardboard contaminates recycling batches. Always separate clean from soiled portions.",
+    "keywords": ["pizza box", "cardboard box", "greasy cardboard"]
+  },
+  {
+    "item": "aluminum can",
+    "category": "Recyclable",
+    "disposal": "Rinse and place in recycling bin. Crushing cans saves space but check local guidelines.",
+    "ecoTip": "Recycling aluminum saves 95% of energy compared to producing new aluminum. One can recycled saves enough energy to run a TV for 3 hours.",
+    "keywords": ["aluminum", "can", "soda can", "beer can", "metal can"]
+  },
+  {
+    "item": "paper",
+    "category": "Recyclable",
+    "disposal": "Place clean, dry paper in recycling bin. Remove plastic windows from envelopes.",
+    "ecoTip": "Recycling one ton of paper saves 17 trees, 7,000 gallons of water, and enough energy to power a home for 6 months.",
+    "keywords": ["paper", "office paper", "notebook", "newspaper"]
+  },
+  {
+    "item": "food waste",
+    "category": "Biodegradable",
+    "disposal": "Compost if possible, or dispose in organic waste bin. Avoid mixing with recyclables.",
+    "ecoTip": "Food waste in landfills produces methane, a greenhouse gas 25x more potent than CO2. Composting turns waste into valuable soil.",
+    "keywords": ["food", "food waste", "leftovers", "scraps"]
+  },
+  {
+    "item": "plastic bag",
+    "category": "Recyclable",
+    "disposal": "Return to grocery store drop-off bins. Do not place in curbside recycling as they jam machinery.",
+    "ecoTip": "500 billion plastic bags are used worldwide annually. Switching to reusable bags can eliminate hundreds of bags per year.",
+    "keywords": ["plastic bag", "shopping bag", "grocery bag", "polythene"]
+  },
+  {
+    "item": "smartphone",
+    "category": "E-Waste",
+    "disposal": "Take to electronics recycling center or manufacturer take-back program. Remove personal data first.",
+    "ecoTip": "E-waste contains valuable materials like gold and copper. One million recycled phones can recover 35,000 lbs of copper and 75 lbs of gold.",
+    "keywords": ["phone", "smartphone", "mobile", "cell phone"]
+  },
+  {
+    "item": "styrofoam",
+    "category": "Non-Recyclable",
+    "disposal": "Check for specialized styrofoam recycling programs. Otherwise, dispose in general waste. Reduce future use.",
+    "ecoTip": "Styrofoam takes 500+ years to decompose. Opt for biodegradable packaging alternatives whenever possible.",
+    "keywords": ["styrofoam", "polystyrene", "foam", "packing material"]
+  },
+  {
+    "item": "milk carton",
+    "category": "Recyclable",
+    "disposal": "Rinse, flatten, and place in recycling. Many cartons have plastic lining but are still recyclable.",
+    "ecoTip": "Carton recycling reduces greenhouse gases by 1/3 compared to landfilling. Look for cartons made from renewable materials.",
+    "keywords": ["milk carton", "juice carton", "tetra pak", "carton"]
+  },
+  {
+    "item": "broken glass",
+    "category": "Hazardous",
+    "disposal": "Wrap securely in newspaper or cardboard, label 'broken glass', and place in general waste. Do not recycle broken glass.",
+    "ecoTip": "Prevent glass waste by using durable containers. When broken, proper disposal prevents injuries to waste workers.",
+    "keywords": ["broken glass", "shattered glass", "glass shards"]
+  },
+  {
+    "item": "coffee grounds",
+    "category": "Biodegradable",
+    "disposal": "Compost or use as fertilizer. Can also be disposed in organic waste bin.",
+    "ecoTip": "Coffee grounds are nitrogen-rich and excellent for composting. They also repel garden pests naturally.",
+    "keywords": ["coffee", "coffee grounds", "coffee waste"]
+  },
+  {
+    "item": "laptop",
+    "category": "E-Waste",
+    "disposal": "Take to certified e-waste recycler or manufacturer recycling program. Wipe all personal data first.",
+    "ecoTip": "Laptops contain hazardous materials like mercury and lead, but also valuable metals. Proper recycling recovers resources and prevents pollution.",
+    "keywords": ["laptop", "computer", "notebook computer"]
+  },
+  {
+    "item": "diapers",
+    "category": "Non-Recyclable",
+    "disposal": "Dispose in general waste. Some areas have specialized diaper composting programs.",
+    "ecoTip": "Disposable diapers take 500 years to decompose. Consider cloth diapers or biodegradable alternatives.",
+    "keywords": ["diaper", "nappy", "baby diaper"]
+  },
+  {
+    "item": "wine bottle",
+    "category": "Recyclable",
+    "disposal": "Remove cork/cap, rinse, and place in glass recycling. Corks can be composted or specially recycled.",
+    "ecoTip": "Glass recycling is infinitely repeatable. Your wine bottle can become a new bottle in 30 days.",
+    "keywords": ["wine bottle", "wine", "liquor bottle"]
+  },
+  {
+    "item": "cardboard box",
+    "category": "Recyclable",
+    "disposal": "Flatten, remove tape/labels if possible, and place in recycling. Keep dry and clean.",
+    "ecoTip": "Cardboard recycling saves 9 cubic yards of landfill space per ton. Reuse boxes before recycling when possible.",
+    "keywords": ["cardboard", "box", "packaging", "carton"]
+  },
+  {
+    "item": "light bulb",
+    "category": "Hazardous",
+    "disposal": "LED and incandescent can be general waste. CFLs and fluorescent must go to hazardous waste facility.",
+    "ecoTip": "LED bulbs use 75% less energy and last 25x longer than incandescent. Always choose energy-efficient lighting.",
+    "keywords": ["light bulb", "bulb", "cfl", "led", "fluorescent"]
+  },
+  {
+    "item": "egg shells",
+    "category": "Biodegradable",
+    "disposal": "Compost or place in organic waste. Can also be crushed and used as garden supplement.",
+    "ecoTip": "Egg shells are calcium-rich and excellent for compost. They help balance pH and provide nutrients to soil.",
+    "keywords": ["egg shell", "egg shells", "eggshell"]
+  },
+  {
+    "item": "toothbrush",
+    "category": "Non-Recyclable",
+    "disposal": "Dispose in general waste. Consider switching to bamboo toothbrushes for biodegradable option.",
+    "ecoTip": "Over 1 billion plastic toothbrushes are thrown away annually in the US alone. Bamboo alternatives decompose naturally.",
+    "keywords": ["toothbrush", "brush"]
+  },
+  {
+    "item": "newspaper",
+    "category": "Recyclable",
+    "disposal": "Keep dry and place in paper recycling bin. Remove any plastic wrapping first.",
+    "ecoTip": "Recycling newspapers reduces landfill waste and saves trees. Digital subscriptions eliminate paper waste entirely.",
+    "keywords": ["newspaper", "news", "paper"]
+  },
+  {
+    "item": "aerosol can",
+    "category": "Recyclable",
+    "disposal": "Empty completely before recycling. Do not puncture or crush. Check if local facility accepts aerosols.",
+    "ecoTip": "Aerosol cans are steel and aluminum - highly recyclable. Ensure they're empty to prevent explosions during processing.",
+    "keywords": ["aerosol", "spray can", "deodorant can"]
+  },
+  {
+    "item": "tea bags",
+    "category": "Depends",
+    "disposal": "If 100% paper/plant-based: compost. If contains plastic: remove staples and dispose in general waste.",
+    "ecoTip": "Many tea bags contain plastic. Choose loose leaf tea or certified compostable bags to reduce waste.",
+    "keywords": ["tea bag", "tea", "teabag"]
+  },
+  {
+    "item": "mirror",
+    "category": "Non-Recyclable",
+    "disposal": "Wrap securely and dispose in general waste. Mirrors have coatings that prevent glass recycling.",
+    "ecoTip": "Mirrors contain reflective coatings that contaminate glass recycling. Donate functional mirrors instead.",
+    "keywords": ["mirror", "looking glass"]
+  },
+  {
+    "item": "paint can",
+    "category": "Hazardous",
+    "disposal": "Latex paint can be dried out and trashed. Oil-based paint must go to hazardous waste facility.",
+    "ecoTip": "Donate unused paint to community programs. Proper disposal prevents soil and water contamination.",
+    "keywords": ["paint", "paint can", "paint bucket"]
+  },
+  {
+    "item": "chip bag",
+    "category": "Non-Recyclable",
+    "disposal": "Most chip bags are metallized plastic and cannot be recycled. Some programs like TerraCycle accept them.",
+    "ecoTip": "Chip bags are made of mixed materials that are hard to separate. Buy larger bags to reduce per-serving waste.",
+    "keywords": ["chip bag", "chips", "crisp packet", "snack bag"]
+  },
+  {
+    "item": "cotton swabs",
+    "category": "Non-Recyclable",
+    "disposal": "Dispose in general waste. Choose bamboo or paper stick versions for less environmental impact.",
+    "ecoTip": "Plastic cotton swabs harm marine life. Switch to paper or bamboo alternatives that biodegrade naturally.",
+    "keywords": ["cotton swab", "q-tip", "cotton bud"]
+  },
+  {
+    "item": "yogurt container",
+    "category": "Recyclable",
+    "disposal": "Rinse thoroughly and check recycling symbol. Most plastic yogurt containers are recyclable.",
+    "ecoTip": "Buy larger containers to reduce packaging waste. Some brands use plant-based packaging that's more eco-friendly.",
+    "keywords": ["yogurt container", "yogurt cup", "yoghurt"]
+  },
+  {
+    "item": "receipt",
+    "category": "Non-Recyclable",
+    "disposal": "Thermal receipts contain BPA and should go in general waste, not recycling.",
+    "ecoTip": "Request digital receipts instead. Thermal paper cannot be recycled and contains harmful chemicals.",
+    "keywords": ["receipt", "sales receipt", "thermal paper"]
+  },
+  {
+    "item": "clothing",
+    "category": "Reusable",
+    "disposal": "Donate wearable clothes to charity. Damaged items can go to textile recycling bins.",
+    "ecoTip": "Fashion industry generates 92 million tons of waste annually. Donate, swap, or repurpose clothes before discarding.",
+    "keywords": ["clothes", "clothing", "fabric", "textiles", "shirt", "pants"]
+  },
+  {
+    "item": "shoes",
+    "category": "Reusable",
+    "disposal": "Donate wearable shoes. Some brands have take-back programs. Athletic shoes can be recycled at Nike stores.",
+    "ecoTip": "300 million pairs of shoes are thrown away annually. Donate or recycle through specialty programs.",
+    "keywords": ["shoes", "sneakers", "boots", "footwear"]
+  },
+  {
+    "item": "carpet",
+    "category": "Recyclable",
+    "disposal": "Take to carpet recycling facility or check with retailers for take-back programs.",
+    "ecoTip": "Carpets contain valuable nylon and polyester. Recycling one square yard saves 4 lbs of carpet from landfills.",
+    "keywords": ["carpet", "rug", "flooring"]
+  },
+  {
+    "item": "mattress",
+    "category": "Recyclable",
+    "disposal": "Contact mattress recycling facilities. Many components (springs, foam, fabric) can be recycled.",
+    "ecoTip": "20 million mattresses are landfilled annually. Up to 90% of mattress materials can be recycled.",
+    "keywords": ["mattress", "bed", "box spring"]
+  },
+  {
+    "item": "medicine",
+    "category": "Hazardous",
+    "disposal": "Take to pharmacy take-back programs or medication disposal sites. Never flush or trash.",
+    "ecoTip": "Improper medicine disposal contaminates water systems. Use designated drop-off locations to protect ecosystems.",
+    "keywords": ["medicine", "medication", "pills", "drugs", "prescription"]
+  },
+  {
+    "item": "motor oil",
+    "category": "Hazardous",
+    "disposal": "Take to auto parts stores or hazardous waste facility. Never pour down drains or on ground.",
+    "ecoTip": "One gallon of oil can contaminate 1 million gallons of water. Motor oil is 100% recyclable and can be re-refined.",
+    "keywords": ["motor oil", "engine oil", "oil", "car oil"]
+  },
+  {
+    "item": "furniture",
+    "category": "Reusable",
+    "disposal": "Donate functional furniture. Otherwise, check for bulk waste pickup or take to disposal facility.",
+    "ecoTip": "12 million tons of furniture waste is generated annually. Donate, sell, or upcycle before disposing.",
+    "keywords": ["furniture", "couch", "table", "chair", "desk"]
+  },
+  {
+    "item": "propane tank",
+    "category": "Hazardous",
+    "disposal": "Exchange at retailers or take to hazardous waste facility. Never trash or puncture tanks.",
+    "ecoTip": "Propane tanks can explode if improperly disposed. Always use exchange programs or proper disposal sites.",
+    "keywords": ["propane", "gas tank", "propane tank"]
+  },
+  {
+    "item": "cd",
+    "category": "Recyclable",
+    "disposal": "Check for e-waste or specialty plastic recycling programs. Some charities accept donations.",
+    "ecoTip": "CDs take over 1 million years to decompose. Donate working CDs or find specialized recycling programs.",
+    "keywords": ["cd", "dvd", "compact disc", "disc"]
+  },
+  {
+    "item": "christmas lights",
+    "category": "E-Waste",
+    "disposal": "Take to e-waste recycling or hardware stores that accept them. Never trash due to copper content.",
+    "ecoTip": "Christmas lights contain valuable copper. Many retailers offer recycling programs during holiday season.",
+    "keywords": ["christmas lights", "string lights", "holiday lights"]
+  },
+  {
+    "item": "packing peanuts",
+    "category": "Reusable",
+    "disposal": "Reuse or take to shipping stores. Biodegradable ones can be dissolved in water and composted.",
+    "ecoTip": "Test packing peanuts in water - if they dissolve, they're biodegradable cornstarch. Reuse traditional ones.",
+    "keywords": ["packing peanuts", "foam peanuts", "packaging"]
+  },
+  {
+    "item": "nail polish",
+    "category": "Hazardous",
+    "disposal": "Take to hazardous waste facility. Never pour down drain or throw in regular trash.",
+    "ecoTip": "Nail polish contains toxic chemicals. Proper disposal prevents water contamination and environmental harm.",
+    "keywords": ["nail polish", "polish", "nail varnish"]
+  },
+  {
+    "item": "photograph",
+    "category": "Non-Recyclable",
+    "disposal": "Place in general waste. Photo paper has chemical coating that prevents recycling.",
+    "ecoTip": "Digital photos eliminate paper waste entirely. Scan important physical photos for preservation.",
+    "keywords": ["photograph", "photo", "picture", "print"]
+  },
+  {
+    "item": "razor",
+    "category": "Recyclable",
+    "disposal": "Place blades in sharps container or secure in cardboard, then trash. Some programs recycle razors.",
+    "ecoTip": "2 billion disposable razors are trashed annually. Switch to safety razors with replaceable blades.",
+    "keywords": ["razor", "blade", "shaving razor"]
+  },
+  {
+    "item": "tissue paper",
+    "category": "Non-Recyclable",
+    "disposal": "Used tissues go in general waste. Gift tissue can be reused or composted if chemical-free.",
+    "ecoTip": "Tissues have short fibers unsuitable for recycling. Use handkerchiefs or choose recycled tissue products.",
+    "keywords": ["tissue", "tissue paper", "kleenex"]
+  },
+  {
+    "item": "aluminum foil",
+    "category": "Recyclable",
+    "disposal": "Clean foil thoroughly (no food residue) and ball up before recycling. Dirty foil goes to trash.",
+    "ecoTip": "Clean aluminum foil is infinitely recyclable. Rinse and reuse foil multiple times before recycling.",
+    "keywords": ["aluminum foil", "foil", "tin foil"]
+  },
+  {
+    "item": "ceramic",
+    "category": "Non-Recyclable",
+    "disposal": "Donate usable ceramics. Broken pieces go in general waste - they contaminate glass recycling.",
+    "ecoTip": "Ceramics have different melting points than glass and ruin recycling batches. Donate or repurpose intact items.",
+    "keywords": ["ceramic", "pottery", "plate", "mug", "dishes"]
+  },
+  {
+    "item": "car tire",
+    "category": "Recyclable",
+    "disposal": "Take to tire retailers or recycling facilities. Many offer free tire recycling with new purchase.",
+    "ecoTip": "Tires can be recycled into playground surfaces, asphalt, and fuel. Never landfill or burn tires.",
+    "keywords": ["tire", "tyre", "car tire", "wheel"]
+  }
+]
